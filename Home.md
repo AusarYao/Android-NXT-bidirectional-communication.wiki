@@ -4,3 +4,5 @@ This is my first project and its not quite complete. It is based on another proj
 Any one who is also interested in making their NXT interacting with phone is welcome to use the code
 
 This project is written in Java both on NXT side and Android. Also, please follow the lejos tutorials on http://www.lejos.org/nxt/nxj/tutorial/index.htm lejos before hand.
+
+Feel free to contact me at auseryao00@163.com
